@@ -19,9 +19,6 @@ Homepage: https://ethanhouseworth.com
 - [DJ Lighting System](https://ethanhouseworth.com/projects/dj-lighting.html)
   DJ Lighting System, Govee lights with curated scenes synced to deep house and tech house sets.
 
-- [DJ Track Acquisition](https://ethanhouseworth.com/projects/dj-tracks.html)
-  DJ Track Acquisition, automated pipeline from Spotify discovery to Rekordbox-ready tracks.
-
 - [My First Agentic Purchase](https://ethanhouseworth.com/projects/first-purchase.html)
   AI agents bought music online with a real credit card. Two minutes of human involvement.
 
