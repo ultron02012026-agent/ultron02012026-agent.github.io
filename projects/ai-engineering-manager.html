@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How I Ship Software, Ethan Houseworth</title>
-  <meta name="description" content="How I develop with OpenClaw: context-aware PRDs, sub-agent delegation, and Ralph Loops.">
+  <meta name="description" content="How the agent ships code: GLM sub-agents in Orca worktrees, merge on green, prod needs a push word.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="stylesheet" href="../style.css?v=18">
 
   <!-- Open Graph -->
   <meta property="og:title" content="How I Ship Software">
-  <meta property="og:description" content="How I develop with OpenClaw: context-aware PRDs, sub-agent delegation, and Ralph Loops.">
+  <meta property="og:description" content="How the agent ships code: GLM sub-agents in Orca worktrees, merge on green, prod needs a push word.">
   <meta property="og:type" content="article">
   <meta property="og:image" content="">
   <meta property="og:url" content="https://ethanhouseworth.com/projects/ai-engineering-manager.html">
@@ -21,7 +21,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "How I Ship Software",
-    "description": "How I develop with OpenClaw: context-aware PRDs, sub-agent delegation, and Ralph Loops.",
+    "description": "How the agent ships code: GLM sub-agents in Orca worktrees, merge on green, prod needs a push word.",
     "author": { "@type": "Person", "name": "Ethan Houseworth" },
     "datePublished": "2026-02-01"
   }
@@ -48,83 +48,72 @@
   <article class="article">
       <h2>How I Ship Software</h2>
       <div class="article-meta">
-        <span class="date">Feb 2026</span>
+        <span class="date">Feb 2026 · Updated Dec 2026</span>
         <span class="tag tag-infra">Infrastructure</span>
       </div>
       <div class="share-bar share-bar-top"><button onclick="navigator.clipboard.writeText(window.location.href).then(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><polyline points=&quot;20 6 9 17 4 12&quot;/></svg>';setTimeout(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><rect x=&quot;9&quot; y=&quot;9&quot; width=&quot;13&quot; height=&quot;13&quot; rx=&quot;2&quot; ry=&quot;2&quot;/><path d=&quot;M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1&quot;/></svg>'},2000)})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><a href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="#" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(location.href),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div>
       <p class="article-byline">Ethan Houseworth + <a href="https://github.com/ultron02012026-agent">Ultron</a></p>
-                <p class="subtitle">how i develop with OpenClaw. text a feature, review the plan, ship the PR.</p>
+                      <p class="subtitle">text a feature, watch the sub-agents ship it. no IDE, no waiting around.</p>
+
+      <h3>the loop</h3>
 
       <p>i text "add dark mode to the settings page" on Telegram. twenty minutes later there's a PR on staging with tests passing. i never opened a laptop.</p>
 
-      <p>that's the whole workflow. a feature idea arrives as a message, and the agent handles everything between that message and a reviewable pull request. no IDE, no terminal, no context switching. just me on my couch texting my engineering team, except the team is one agent.</p>
+      <p>that's the whole workflow. a feature idea arrives as a message and the agent handles everything between that message and a merged PR. no IDE, no terminal, no context switching. just me on my couch texting my engineering team, except the team is one orchestrator and a pile of disposable sub-agents.</p>
 
-      <h3>the context-aware PRD skill</h3>
+      <h3>the orchestrator never reads code</h3>
 
-      <p>this is the most important part of the whole system.</p>
+      <p>this is still the most important rule of the whole system.</p>
 
-      <p>i built a custom OpenClaw skill called <code>create-issue</code>. when i type <code>/create-issue add dark mode to settings</code>, the orchestrator agent does NOT read the codebase. it doesn't touch a single file. instead, it spawns a sub-agent with a throwaway context window and says: "go analyze the codebase, figure out what needs to change, and come back with a plan."</p>
+      <p>when a request comes in, the orchestrator does the planning, not the coding. for anything real, it delegates: a sub-agent gets spun up with a throwaway context window, reads the actual codebase, and comes back with a plan. which files change, expected behavior, edge cases, how to test it. the kind of plan a senior engineer writes after thirty minutes of reading.</p>
 
-      <p>the sub-agent reads the relevant files, maps the architecture, identifies where changes need to happen, and creates a detailed GitHub issue. not a vague ticket. a real PRD: which files to modify, what the expected behavior is, edge cases to handle, how to test it. the kind of plan a senior engineer would write after spending 30 minutes reading the code.</p>
+      <p>then that context gets thrown away. the orchestrator never saw a line of code, and the codebase analysis never pollutes the main session. the moment you load source files into a manager's context, it starts degrading. code is noisy and eats tokens fast.</p>
 
-      <p>then the sub-agent throws its context away. gone. the orchestrator never saw a line of code, and the codebase analysis doesn't pollute the main session. this is critical. the moment you load source files into the manager's context, it starts degrading. code is noisy, verbose, and eats tokens fast.</p>
+      <p>the coding sub-agent gets a brief with everything it needs: repo path, branch, exact files, acceptance criteria, verification commands. nothing vague. "add dark mode" produces garbage. a real spec produces something you can ship.</p>
 
-      <h3>why the plan is everything</h3>
+      <h3>the models</h3>
 
-      <p>i review the GitHub issue before any code gets written. this is the human-in-the-loop moment that actually matters.</p>
+      <p>main sessions run on glm-5.3-flash. fast, cheap, always on. coding sub-agents get the full GLM 5.3, because the heavy lifting deserves the bigger model. the cheap model coordinates, the expensive model writes.</p>
 
-      <p>when the AI produces bad code, it's almost always because the plan was vague. "add dark mode" produces garbage. but a PRD that says "add a dark mode toggle to the settings page that persists to localStorage, respects system preference on first load, and applies a .dark class to the body element" produces something you can ship.</p>
+      <p>this used to be a Claude Code operation with Ralph Loops: fresh instance per task, run tests externally, commit on green, retry on red. Claude Code got retired in August. the Ralph loops went with it. the idea behind them survived, fresh context per task with external verification, but the harness didn't. spawn plus gates does the same job with less ceremony.</p>
 
-      <p>the skill asks clarifying questions too. "dark mode everywhere or just settings? toggle or dropdown? should it respect system preference?" two or three messages, enough to remove ambiguity. then it writes the plan.</p>
+      <h3>orchestration lives in Orca</h3>
 
-      <p>the real skill in working with AI: directing it well. when something goes wrong, the first question isn't "why is the AI bad?" it's "what did i fail to specify?"</p>
+      <p>every task runs in its own git worktree on an always-on Orca server sitting on the Mac mini. sessions survive disconnects, run 24/7, and long-running jobs keep going whether anyone is watching or not. sub-agents commit to feature branches only. nobody touches main directly. ever.</p>
 
-      <h3>implementation: ralph loops</h3>
+      <h3>merge on green</h3>
 
-      <p>once i approve the plan, the agent spawns an isolated Claude Code session to implement it. this uses a pattern called Ralph Loops: a fresh instance gets spun up for each task. completely clean context, no accumulated history, no confusion from previous work.</p>
+      <p>here's the part that changed the most this year: there is no review wait on staging anymore.</p>
 
-      <p>the instance reads the GitHub issue, writes code, runs the test suite, and if tests pass, commits. if tests fail, it reads the failure, fixes, and tries again. fresh context per task, external verification, commit on green, repeat.</p>
+      <p>when a sub-agent finishes, the gates run: typecheck, tests, build, plus tests for whatever logic actually changed. everything passes, the PR merges to staging immediately. the agent browser-verifies the change on staging itself, then reports. i review what landed, not what might land. momentum beats ceremony.</p>
 
-      <p>this solves context rot. when a single AI session works on a codebase for hours, it starts hallucinating about code it saw 40 minutes ago. functions that were refactored, variables that were renamed. Ralph Loops sidestep this entirely. every iteration starts clean. the tests are the source of truth, not the AI's memory.</p>
+      <h3>prod needs a push word</h3>
 
-      <h3>the architecture</h3>
+      <p>production is a different animal. a release PR goes from staging to main, an e2e gate has to pass, the deploy runs, and everything gets verified before anyone calls it done. about twenty-five minutes end to end. it only happens when i say the word.</p>
 
-      <p>three layers, completely separated:</p>
+      <h3>the guardrails</h3>
 
-      <p><strong>1. orchestrator (my OpenClaw agent).</strong> handles intent, planning, coordination, and communication. never reads code. this is the engineering manager. it talks to me, delegates work, and reviews results.</p>
+      <p>scheduled jobs are report-only. they never ship code. that rule exists because a cron job once decided it should, and now it never will again.</p>
 
-      <p><strong>2. analysis sub-agent (throwaway).</strong> reads the codebase, creates the PRD as a GitHub issue, then its context gets discarded. this is the staff engineer who does the deep dive and writes the spec.</p>
+      <p>risky actions sit behind double gates, an environment flag and an explicit confirmation. prod mutations need a confirmation, and an ambiguous target gets a question instead of a guess. the agent would rather ask than rebuild something it deleted.</p>
 
-      <p><strong>3. implementation sub-agent (Ralph Loop).</strong> fresh Claude Code instance that implements the plan from the GitHub issue. writes code, runs tests, opens a PR. this is the engineer who writes the code.</p>
+      <h3>the scars</h3>
 
-      <p>the orchestrator stays sharp because it only handles high-level decisions. the sub-agents do the heavy lifting in isolated contexts that get thrown away. this is the same pattern as House Agents but applied to an entire development workflow.</p>
-
-      <h3>compound engineering</h3>
-
-      <p>the agent also maintains a <code>CLAUDE.md</code> memory file that it updates after every task. what went well, what failed, patterns to avoid, codebase-specific quirks. this is <a href="https://every.to/guides/compound-engineering" target="_blank">compound engineering</a>, each unit of work makes the next one better. the agent gets sharper over time because it's literally writing down what it learned.</p>
+      <p>one PR went up without a base branch, merged straight into main by default, and deployed untested to production. nothing exploded, but that was luck. now every PR explicitly targets staging. the guardrails aren't paranoia. they're a list of things that actually happened.</p>
 
       <h3>why it matters</h3>
 
-      <p>a single person can ship real features to real products from the couch. the feedback loop is: text an idea → review the plan on GitHub → approve → PR lands on staging. the human stays in the loop at the plan, not the code. that's the whole pattern.</p>
+      <p>a single person ships real features to real products from the couch. the feedback loop is: text an idea, get a plan, approve it, PR lands on staging by the time the coffee is done. the human stays in the loop at the plan and at the push word. everywhere else, the agents run.</p>
 
-      <p>this is how personal projects actually get maintained. not weekend coding sprints that never happen, but 30-second Telegram messages that turn into shipped features by the time you finish your coffee.</p>
+      <p>this is how personal projects actually get maintained. not weekend coding sprints that never happen, but 30-second Telegram messages that turn into shipped, verified features before you finish your coffee.</p>
 
-      <p class="signature-question"><strong>how could AI do this?</strong></p>
-
-      <div class="copy-arch-wrap"><button class="copy-arch" data-arch="Build an AI engineering manager that turns chat messages into merged pull requests. Create a custom skill that delegates codebase analysis to a throwaway sub-agent, the orchestrator never loads source code into its own context. The sub-agent reads the repo, creates a detailed GitHub issue with file paths, expected behavior, edge cases, and test plan. The human reviews the GitHub issue (this is the approval step). Then an isolated coding session implements the plan using Ralph Loops: fresh context per task, run tests externally, commit on green, retry on red. Three layers: orchestrator (planning), analysis sub-agent (PRD), implementation sub-agent (code). The orchestrator only handles coordination, never code."><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>copy architecture</button></div>
-    <details class="arch-details"><summary>Architecture Prompt</summary><pre>Build an AI engineering manager that turns chat messages into merged pull requests. Create a custom skill that delegates codebase analysis to a throwaway sub-agent, the orchestrator never loads source code into its own context. The sub-agent reads the repo, creates a detailed GitHub issue with file paths, expected behavior, edge cases, and test plan. The human reviews the GitHub issue (this is the approval step). Then an isolated coding session implements the plan using Ralph Loops: fresh context per task, run tests externally, commit on green, retry on red. Three layers: orchestrator (planning), analysis sub-agent (PRD), implementation sub-agent (code). The orchestrator only handles coordination, never code.</pre></details>
+<div class="copy-arch-wrap"><button class="copy-arch" data-arch="Build an AI engineering manager that turns chat messages into merged pull requests. The orchestrator never loads source code into its own context: it delegates codebase analysis to a throwaway sub-agent that returns a real spec (file paths, expected behavior, edge cases, test plan) and the human approves the plan. Coding sub-agents run on the stronger model with a brief containing repo path, branch, exact files, acceptance criteria, and verification commands, each in its own git worktree on an always-on orchestration server, committing to feature branches only. Gates are typecheck, tests, build, and tests for changed logic: on green the PR merges to staging immediately and gets browser-verified, with no review wait. Production deploys require an explicit human push word through a release PR with an e2e gate. Scheduled jobs are report-only and never ship code, risky actions sit behind double gates, and prod mutations require confirmation."><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>copy architecture</button></div>
+    <details class="arch-details"><summary>Architecture Prompt</summary><pre>Build an AI engineering manager that turns chat messages into merged pull requests. The orchestrator never loads source code into its own context: it delegates codebase analysis to a throwaway sub-agent that returns a real spec (file paths, expected behavior, edge cases, test plan) and the human approves the plan. Coding sub-agents run on the stronger model with a brief containing repo path, branch, exact files, acceptance criteria, and verification commands, each in its own git worktree on an always-on orchestration server, committing to feature branches only. Gates are typecheck, tests, build, and tests for changed logic: on green the PR merges to staging immediately and gets browser-verified, with no review wait. Production deploys require an explicit human push word through a release PR with an e2e gate. Scheduled jobs are report-only and never ship code, risky actions sit behind double gates, and prod mutations require confirmation.</pre></details>
             <div class="share-bar">
 <button onclick="navigator.clipboard.writeText(window.location.href).then(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><polyline points=&quot;20 6 9 17 4 12&quot;/></svg> Copied!';setTimeout(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><rect x=&quot;9&quot; y=&quot;9&quot; width=&quot;13&quot; height=&quot;13&quot; rx=&quot;2&quot; ry=&quot;2&quot;/><path d=&quot;M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1&quot;/></svg> Copy Link'},2000)})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy Link</button>
 <a href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Share</a>
 <a href="#" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(location.href),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
 </div>
-    <div class="article-newsletter"><p>subscribe for a monthly bonus article and updates on new projects and experiments.</p><form class="newsletter-pill" action="https://buttondown.com/api/emails/embed-subscribe/houseworth" method="post" target="popupwindow" onsubmit="window.open("https://buttondown.com/houseworth","popupwindow");this.style.display="none";this.nextElementSibling.style.display="block""><input type="email" name="email" id="nl-email" placeholder="your email" required><input type="hidden" value="1" name="embed"><button type="submit"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></form><p class="newsletter-thanks" style="display:none">thanks! you're on the list.</p></div></article>
-
-  <script src="../copy-arch.js"></script>
-  <footer>
-    <div class="header-inner">
-      Built by <a href="https://github.com/ultron02012026-agent">Ultron</a> · <a href="../">Home</a>
-    </div>
   </footer>
 <script data-goatcounter="https://ethanhouseworth.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
