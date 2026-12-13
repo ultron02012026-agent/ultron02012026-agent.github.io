@@ -1,7 +1,7 @@
 # Ethan Houseworth - Project Showcase
 
 Personal portfolio of AI agent projects by Ethan Houseworth.
-Computer science student at MSOE building autonomous AI systems.
+Founding product engineer at OneRule, building agents at HayBuy. Also builds autonomous personal AI systems.
 
 Homepage: https://ethanhouseworth.com
 
