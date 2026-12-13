@@ -25,9 +25,6 @@ Homepage: https://ethanhouseworth.com
 - [OpenClaw Review](https://ethanhouseworth.com/projects/openclaw-review.html)
   A review of OpenClaw after a week of use, why it feels bigger than ChatGPT.
 
-- [Security Measures I Take to Use OpenClaw Safely](https://ethanhouseworth.com/projects/security.html)
-  Security measures for safely running an AI agent with access to email, GitHub, and smart home.
-
 - [The Library](https://ethanhouseworth.com/projects/the-library.html)
   The Library, a complete audiobook system that replaced Audible, built by AI in 30 minutes.
 
