@@ -53,11 +53,11 @@
 
       <p class="signature-question"><strong>how could AI do this?</strong></p>
 
-      <p>now: screenshot the track to <a href="dj-sam.html">DJ Sam</a> on Telegram during the week. he identifies the track, adds it to the wishlist. Friday, i tell Sam we're ready to purchase. he builds the cart across Beatport and Bandcamp, sends it to Ultron for payment (Sam doesn't have card access). Ultron completes the checkout, sends the tracks back to Sam. Sam downloads, organizes in Google Drive, applies metadata, and syncs to Rekordbox via pyrekordbox. tracks are loaded on the XDJ-XZ before dinner.</p>
+      <p>now: screenshot the track to DJ Sam on Telegram during the week. he identifies the track, adds it to the wishlist. Friday, i tell Sam we're ready to purchase. he builds the cart across Beatport and Bandcamp, sends it to Ultron for payment (Sam doesn't have card access). Ultron completes the checkout, sends the tracks back to Sam. Sam downloads, organizes in Google Drive, applies metadata, and syncs to Rekordbox via pyrekordbox. tracks are loaded on the XDJ-XZ before dinner.</p>
 
       <h3>two agents, one pipeline</h3>
 
-      <p>this is a multi-agent workflow. <a href="dj-sam.html">DJ Sam</a> is the music expert, he manages the library, knows the labels, handles the curation. Ultron handles the money, browser automation for checkout, and the handoff back. neither agent does the other's job. Sam never sees a credit card. Ultron never picks tracks.</p>
+      <p>this is a multi-agent workflow. DJ Sam is the music expert, he manages the library, knows the labels, handles the curation. Ultron handles the money, browser automation for checkout, and the handoff back. neither agent does the other's job. Sam never sees a credit card. Ultron never picks tracks.</p>
 
       <p>browser automation drives real browser sessions on Beatport and Bandcamp since neither has cart APIs. the matching has to be smart. "Track Name (Artist Remix)" on Spotify might be listed as "Track Name - Artist Remix - Extended Mix" on Beatport. fuzzy matching handles the naming differences, and uncertain matches get flagged for human review instead of buying the wrong track.</p>
 
