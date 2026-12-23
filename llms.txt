@@ -10,7 +10,7 @@ Homepage: https://ethanhouseworth.com
 - [The Death of the Spreadsheet](https://ethanhouseworth.com/projects/ai-crm.html)
   How AI agents replace CRMs and Google Sheets with SQLite databases and personalized outreach at scale.
 
-- [How I Ship Software](https://ethanhouseworth.com/projects/ai-engineering-manager.html)
+- [Shipping software at the speed of thought](https://ethanhouseworth.com/projects/ai-engineering-manager.html)
   How I develop with OpenClaw: context-aware PRDs, sub-agent delegation, and Ralph Loops.
 
 - [Claude Royale](https://ethanhouseworth.com/projects/claude-royale.html)
