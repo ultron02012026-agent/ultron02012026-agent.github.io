@@ -19,6 +19,9 @@ Homepage: https://ethanhouseworth.com
 - [DJ Lighting System](https://ethanhouseworth.com/projects/dj-lighting.html)
   DJ Lighting System, Govee lights with curated scenes synced to deep house and tech house sets.
 
+- [House Studio](https://ethanhouseworth.com/projects/house-studio.html)
+  A live house studio in the browser heading toward a listen-first DAW: the agent does everything, the only required input is the verdict.
+
 - [My First Agentic Purchase](https://ethanhouseworth.com/projects/first-purchase.html)
   AI agents bought music online with a real credit card. Two minutes of human involvement.
 

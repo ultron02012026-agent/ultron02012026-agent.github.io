@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>House Studio, Ethan Houseworth</title>
+  <meta name="description" content="Ethan still sucks at making music, which is exactly the design brief: a DAW where the agent does everything and the only required input is your verdict.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css?v=18">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="House Studio">
+  <meta property="og:description" content="A live house-music studio in a browser tab, wired to real hardware, built to become a DAW where the only required input is your verdict.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://ethanhouseworth.com/diagrams/house-studio-screenshot.webp">
+  <meta property="og:url" content="https://ethanhouseworth.com/projects/house-studio.html">
+  <meta name="twitter:card" content="summary">
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "House Studio",
+    "description": "A live house studio in the browser, built to become a DAW where the only required input is your verdict.",
+    "author": { "@type": "Person", "name": "Ethan Houseworth" },
+    "datePublished": "2026-12-23"
+  }
+  </script>
+</head>
+<body>
+  <header id="main-header">
+    <div class="header-inner">
+      <h1><a href="../"><span>ethan</span>houseworth</a></h1>
+      <nav><a href="https://github.com/houseworthe" target="_blank">GitHub</a><a href="https://www.linkedin.com/in/ethan-houseworth/" target="_blank">LinkedIn</a></nav>
+    </div>
+  </header>
+
+    <section class="article-hero">
+    <a href="../" class="back">← back to projects</a>
+  </section>
+
+  <article class="article">
+      <h2>House Studio</h2>
+      <div class="article-meta">
+        <span class="date">Dec 2026</span>
+        <span class="tag tag-ai">Music / AI</span>
+      </div>
+      <div class="share-bar share-bar-top"><button onclick="navigator.clipboard.writeText(window.location.href).then(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><polyline points=&quot;20 6 9 17 4 12&quot;/></svg>';setTimeout(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><rect x=&quot;9&quot; y=&quot;9&quot; width=&quot;13&quot; height=&quot;13&quot; rx=&quot;2&quot; ry=&quot;2&quot;/><path d=&quot;M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1&quot;/></svg>'},2000)})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button><a href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="#" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(location.href),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div>
+      <p class="article-byline">Ethan Houseworth + <a href="https://github.com/ultron02012026-agent">Ultron</a></p>
+      <p class="subtitle">i still suck at making music. so the DAW only gets one input from me: the verdict.</p>
+
+      <h3>how it started</h3>
+
+      <p>i've been DJing for years. college radio, apartment sets in Milwaukee. i can play records and read a room. i can't make a track. i've opened Ableton a handful of times and hit the same wall every time: it's built for people who want to learn an instrument. synthesis, warping, the arrangement view, key commands. i never put in that time. i just wanted to make house music.</p>
+
+      <p>so i still suck at making music. that's the honest starting point for this project.</p>
+
+      <h3>the idea</h3>
+
+      <p>the goal is to talk and have an agent do the hard stuff. there's no DAW right now that's good for making house and listening to a lot of kicks and basses in a row. most DAWs are built around editing. i want one built around listening.</p>
+
+      <p>i described it to my agent like this: <em>"i'm just imagining a DAW where you're basically just listening the whole time, and talking with the model, and it's doing everything for you. it's not really there yet, but i think it could get there."</em></p>
+
+      <p>in practice that means the DAW only needs one input from me: whether a sound is good or not. audition it, then keep it or skip it. the agent handles the rest.</p>
+
+      <h3>what it does today</h3>
+
+      <p>right now it's a sample based groovebox that runs in the browser. 128 step loops with swing and sections, per channel EQ, delay, reverb, and kick sidechain. a 48 kHz python engine does the mixing and about sixty websocket commands drive it. it runs on the Mac mini as a service and the browser is the UI.</p>
+
+      <p>my favorite feature is mutes mode. the MPK pads stop triggering samples and start turning channels on and off, and with live record on, those moves get written into the section as it plays. you can jam an arrangement on the pads and it saves. ableton doesn't do that.</p>
+
+      <div style="text-align:center;margin:36px 0"><img src="../diagrams/house-studio-screenshot.webp" alt="House Studio, live groovebox UI" style="max-width:100%;border-radius:16px"></div>
+
+      <p>it also talks to hardware. an MPK mini 3 plays it: keys for instruments, pads for channels, knobs for faders. an M-VAVE FM-1 sits on USB as a sound module, sequenced over MIDI, with its audio coming back through the engine. there's a DX7 librarian that reads .syx banks and sends voices from a list.</p>
+
+      <p>the VSTs get rendered offline instead of running live. Diva, Jun-6, DX7 V, FabFilter, about 23 instruments, run through a few FX chains and saved as playable samples. the live engine stays simple because the heavy plugins never run in real time.</p>
+
+      <p>the feature list isn't the point. it's the body the agent port needs: real audio out, MIDI, and a library of samples on disk.</p>
+
+      <h3>where the agent is now</h3>
+
+      <p>the agent is bad at using house studio right now, and worse at plugins. most of the agent port is still design work. what's planned is a listening rail: generated sounds stream in as previews, you play them with space, keep them with K, skip them with S, and ask for more with M. listening to a generated preview costs nothing. you only spend credits on a keep.</p>
+
+      <p>the agent doesn't do anything unless i ask. the creative decisions stay with me. when i hand something off, i want to say it in a sentence and get it back done.</p>
+
+      <h3>where it goes</h3>
+
+      <p>long term i see the agent as the mixing and mastering engineer. i make the track and i know if it works. EQ moves, compression, stereo width, that's work i'd hand off and check after.</p>
+
+      <p>taste is the most important part, and it's the part that can't be handed off. everything else eventually can.</p>
+
+      <h3>what's next</h3>
+
+      <p>building it out over the next year. the agent port ships first, then the listening rail. my guess is the project looks a lot more interesting a year from now than it does in this article.</p>
+
+      <div class="copy-arch-wrap"><button class="copy-arch" data-arch="Build a listen-first DAW where the human's only required input is a verdict. Core: a live sample-based groovebox in the browser backed by a 48 kHz Python mix engine (128-step loops, swing, sections, live faders and mutes that act on running voices, per-channel EQ/delay/reverb/kick sidechain), served as a single-page app over aiohttp + WebSocket with ~60 JSON commands. Hardware: Akai MPK mini 3 as control surface (keys, pads, learned knob maps) and an M-VAVE FM-1 as a USB sound module sequenced by program changes and MIDI clock, its audio returning through the engine with gain, kick ducking, and de-clicked seams; match it by port identity so firmware reflashes survive. Sound: offline VST3 rendering via pedalboard into a pitch-playable sample library (registered instruments through named FX chains like space, grit, air, dream), a DX7 librarian that parses .syx banks and sends voices by name, and a sample editor with spectral-flux transient detection and non-destructive chops. Agent port: a candidate rail in the UI fed by a generation harness; auditions stream as previews with zero download credits, K keeps (download, slice, load into the loop bank), S skips, M requests more-like-this, and voice commands map to the same verdict verbs. The agent fingerprints the sample library, generates candidates on request, and files keepers automatically. Every metric reduces to time-to-next-sound in the user's ears."><svg viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>copy architecture</button></div>
+    <details class="arch-details"><summary>Architecture Prompt</summary><pre>Build a listen-first DAW where the human's only required input is a verdict. Core: a live sample-based groovebox in the browser backed by a 48 kHz Python mix engine (128-step loops, swing, sections, live faders and mutes that act on running voices, per-channel EQ/delay/reverb/kick sidechain), served as a single-page app over aiohttp + WebSocket with ~60 JSON commands. Hardware: Akai MPK mini 3 as control surface (keys, pads, learned knob maps) and an M-VAVE FM-1 as a USB sound module sequenced by program changes and MIDI clock, its audio returning through the engine with gain, kick ducking, and de-clicked seams; match it by port identity so firmware reflashes survive. Sound: offline VST3 rendering via pedalboard into a pitch-playable sample library (registered instruments through named FX chains like space, grit, air, dream), a DX7 librarian that parses .syx banks and sends voices by name, and a sample editor with spectral-flux transient detection and non-destructive chops. Agent port: a candidate rail in the UI fed by a generation harness; auditions stream as previews with zero download credits, K keeps (download, slice, load into the loop bank), S skips, M requests more-like-this, and voice commands map to the same verdict verbs. The agent fingerprints the sample library, generates candidates on request, and files keepers automatically. Every metric reduces to time-to-next-sound in the user's ears.</pre></details>
+            <div class="share-bar">
+<button onclick="navigator.clipboard.writeText(window.location.href).then(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><polyline points=&quot;20 6 9 17 4 12&quot;/></svg> Copied!';setTimeout(()=>{this.innerHTML='<svg viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><rect x=&quot;9&quot; y=&quot;9&quot; width=&quot;13&quot; height=&quot;13&quot; rx=&quot;2&quot; ry=&quot;2&quot;/><path d=&quot;M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1&quot;/></svg> Copy Link'},2000)})"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy Link</button>
+<a href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg> Share</a>
+<a href="#" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(location.href),'_blank','width=550,height=420');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
+</div>
+  </footer>
+<script data-goatcounter="https://ethanhouseworth.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
